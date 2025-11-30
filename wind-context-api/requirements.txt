@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+numpy
+geopandas
+osmnx
+shapely
+rasterio
+rioxarray
+xarray
+pyproj
+requests
+pandas 
+torch
